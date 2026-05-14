@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased text-slate-900 bg-white selection:bg-apc-green/20;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-apc-green text-white font-semibold rounded-full hover:bg-apc-green-light transition-all duration-300 shadow-lg hover:shadow-apc-green/20 hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 bg-white text-apc-green font-semibold rounded-full border-2 border-apc-green hover:bg-apc-green/5 transition-all duration-300;
+  }
+
+  .glass {
+    @apply bg-white/80 backdrop-blur-md border-b border-white/20;
+  }
+
+  .section-padding {
+    @apply py-16 md:py-24 px-4 max-w-7xl mx-auto;
+  }
+}
+
+/* Custom background pattern - subtle Oyo motif inspiration */
+.oyo-pattern {
+  background-color: #ffffff;
+  background-image: radial-gradient(#008751 0.5px, transparent 0.5px), radial-gradient(#008751 0.5px, #ffffff 0.5px);
+  background-size: 20px 20px;
+  background-position: 0 0, 10px 10px;
+  opacity: 0.03;
+}
+
+.mapo-gradient {
+  background: linear-gradient(135deg, rgba(0, 135, 81, 0.05) 0%, rgba(0, 51, 153, 0.05) 100%);
+}
